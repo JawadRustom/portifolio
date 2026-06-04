@@ -1,0 +1,8 @@
+export { AboutSection } from './about-section'
+export { ContactFooter } from './contact-footer'
+export { HeroSection } from './hero-section'
+export { ProjectsSection } from './projects-section'
+export { ResumeSection } from './resume-section'
+export { ServicesSection } from './services-section'
+export { SiteHeader } from './site-header'
+export { SkillsSection } from './skills-section'
