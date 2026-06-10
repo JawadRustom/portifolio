@@ -43,6 +43,8 @@ export function HeroSection() {
             </Link>
             <Link
               href="/jawad_rustom_cv.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-3 rounded-md border border-border bg-background px-7 py-4 text-sm font-semibold uppercase text-foreground transition hover:-translate-y-0.5 hover:border-accent hover:text-accent"
             >
               Download CV

@@ -29,7 +29,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3">
           <Link
-            href="mailto:Jawad.ru1@gmail.com"
+            href="#contact"
             className="hidden items-center gap-2 rounded-md border border-accent px-5 py-3 text-sm font-semibold uppercase text-accent transition hover:bg-accent hover:text-accent-foreground sm:inline-flex"
           >
             <Mail className="size-4" aria-hidden="true" />
