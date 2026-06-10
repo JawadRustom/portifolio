@@ -69,7 +69,7 @@ export function HeroSection() {
           <div className="absolute -left-5 -top-5 h-full w-full rounded-md border border-accent/70" />
           <div className="group relative overflow-hidden rounded-md border border-border bg-card shadow-2xl shadow-primary/10">
             <Image
-              src="/profile.png"
+              src="/profile.jpeg"
               alt="Jawad Rustom"
               width={900}
               height={900}
